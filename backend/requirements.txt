@@ -1,1 +1,12 @@
 
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+joblib
+python-dotenv
+PyJWT
+python-multipart
+reportlab
+requests
