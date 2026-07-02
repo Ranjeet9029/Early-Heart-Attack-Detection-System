@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+@media print {
+  body {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    background-color: white !important;
+  }
+  
+  /* Hide non-printable elements */
+  .hide-on-print {
+    display: none !important;
+  }
+
+  /* Make the print container fill the page */
+  .print-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: white !important;
+    color: black !important;
+  }
+  
+  /* Safe text colors for printing */
+  .print-container * {
+    color: black !important;
+    border-color: #e5e7eb !important;
+  }
+  .print-container .bg-red-900\/50 {
+    background-color: #fef2f2 !important;
+  }
+  .text-emerald-400 svg { color: #059669 !important; }
+  .text-blue-400 svg { color: #2563eb !important; }
+}
